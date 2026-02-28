@@ -1,0 +1,69 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+}
+
+#controls {
+    padding: 15px;
+    background-color: #fff;
+    border-bottom: 1px solid #ccc;
+}
+
+#graph-container {
+    width: 100%;
+    height: calc(100vh - 60px);
+}
+/* Style général pour tous les boutons */
+button {
+    font-family: "Segoe UI", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Bouton Forward */
+#forward {
+    background-color: #4A90E2;
+    color: white;
+}
+
+#forward:hover {
+    background-color: #357ABD;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 10px rgba(0,0,0,0.15);
+}
+
+/* Bouton Backward */
+#backward {
+    background-color: #FF6B6B;
+    color: white;
+}
+
+#backward:hover {
+    background-color: #E04848;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 10px rgba(0,0,0,0.15);
+}
+
+/* Input goal */
+#goal {
+    padding: 10px 15px;
+    font-size: 14px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+#goal:focus {
+    border-color: #4A90E2;
+    box-shadow: 0 0 5px rgba(74,144,226,0.5);
+}
